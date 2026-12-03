@@ -1,0 +1,86 @@
+                                                  Python Assignment 3: While Loop, For loop and Function
+
+1. Set Up the Game:
+
+Q1) Generate a random number between 1 and 10 that the user has to guess.Import random and use randint function.
+
+The program starts with import random, which is used to import the random module in Python. The random module contains functions that help generate random numbers.he statement secret_number = random.randint(1, 10) generates a random integer between 1 and 10, including both 1 and 10. Here, secret_number is a variable used to store the randomly generated number, and randint() is a function of the random module.The = symbol is called the assignment operator because it assigns the generated number to the variable. Finally, print the secret_number. Each time the program is executed, a different number between 1 and 10 may be generated. Thus, this program is used to generate and display a random number, which can be used as the secret number in a number guessing game.The output is, 
+The secret number : 4
+
+
+2. Prompt the User:
+    
+★ Ask the user to guess the number.
+★ Set a variable attempts to 3, which represents the maximum number of guesses allowed.
+
+The statement attempts = 3 creates a variable named attempts and assigns the value 3 to it. This variable represents the maximum number of guesses allowed for the user in the number guessing game. The user is given three chances to guess the correct number. The statement guess = int(input("Guess a number between 1 and 10: ")) asks the user to enter a number between 1 and 10. The input() function is used to receive input from the user, and the int() function converts the entered value into an integer. The entered number is stored in the variable guess. Finally, the print() statements display the user's guessed number and the maximum number of attempts allowed.The output is, 
+Guess a number between 1 and 10 :  7
+Your guess is: 7
+Maximum attempts: 3
+
+
+3. Implement the Guessing Logic:
+
+★ Use a while loop to allow the user to keep guessing until they get the correct number or run out of attempts.
+★ Provide feedback to the user for each guess:
+  ➢ If the guess is out of the valid range (1 to 10), inform the user.
+  ➢ If the guess is greater than the secret number.
+  ➢ If the guess is lower than the secret number.
+  ➢ If the guess is correct, congratulate the user and end the game.
+
+The while attempts > 0 statement is used to repeat the guessing process as long as the user has attempts remaining. Inside the loop, the input() function asks the user to enter a number between 1 and 10, and the int() function converts the entered value into an integer. The if statement checks whether the guessed number is outside the valid range of 1 to 10. If the number is invalid, an error message is displayed, and the continue statement skips the remaining statements and starts the next iteration of the loop. The elif guess > secret_number condition checks whether the user's guess is greater than the secret number and displays the message "Too high! Try again." Similarly, the elif guess < secret_number condition checks whether the guess is lower than the secret number and displays "Too low! Try again." If none of these conditions is true, the else block executes, which means the user has guessed the correct number. A congratulatory message is displayed, and the break statement terminates the loop. After every valid incorrect guess, the statement attempts -= 1 decreases the remaining attempts by one. Finally, the if attempts == 0 condition checks whether the user has used all three attempts. If so, the program displays a message saying that the attempts are over and reveals the correct number.The output is,
+Guess a number between 1 and 10 :  5
+Too low ! Try again.
+Guess a number between 1 and 10 :  8
+Too low ! Try again.
+Guess a number between 1 and 10 :  0
+Invalid guess! Enter a number between 1 and 10.
+Guess a number between 1 and 10 :  9
+Congratulations! You guessed the correct number.
+
+
+4. Control Statements:
+
+★ Use continue to skip the rest of the loop after informing the user if the guess is out of range.
+★ Use break to exit the loop when the guess is correct.
+★ Use else with the while loop to provide a message like "Better luck next time!" if the user runs out of attempts without guessing the correct number.
+
+The random.randint(1, 10) function generates a random number between 1 and 10. The while attempts > 0 loop repeats the guessing game as long as attempts are available. The continue statement skips the remaining statements in the current iteration when the user's guess is out of range, without reducing the number of attempts. The break statement immediately terminates the loop when the user guesses the correct number. The if, elif, and else statements are used to check whether the guess is correct, too low, or too high. The attempts -= 1 statement decreases the number of attempts by one after each valid but incorrect guess. Finally, the while...else statement displays the message "Better luck next time!" when the user runs out of attempts without guessing the correct number. The else block will not execute if the loop is terminated using the break statement.The output is given below,
+Guess the number (between 1 and 10):  9
+Too high. Try again.
+Guess the number (between 1 and 10):  4
+Too high. Try again.
+Guess the number (between 1 and 10):  2
+Congratulations! You guessed the correct number.
+
+
+Multiplication Table Generator using For Loop:
+
+Create a Python program that generates and prints a multiplication table (from 1 to 10) for a given number using a for loop and the range function.
+
+The input() function is used to ask the user to enter a number for which they want to generate the multiplication table. The int() function converts the entered value into an integer and stores it in the variable num. The for loop with range(1, 11) repeats the statements from 1 to 10. In each iteration, the variable i represents the current multiplication number. The print() statement displays the multiplication table by multiplying num with i. The num * i expression calculates the result, and the loop continues until the multiplication table reaches 10.The output is geiven below,
+Enter the number for which you want the multiplication table: 5
+5 x 1  = 5
+5 x 2  = 10
+5 x 3  = 15
+5 x 4  = 20
+5 x 5  = 25
+5 x 6  = 30
+5 x 7  = 35
+5 x 8  = 40
+5 x 9  = 45
+5 x 10  = 50
+
+
+BMI Calculator:
+
+Problem Statement: Create a Python program that calculates the Body Mass Index(BMI).
+Hint: BMI = weight (kg) / [height (m)]2
+
+he input() function is used to get the user's weight in kilograms and height in meters. The float() function converts the entered values into decimal numbers and stores them in the variables weight and height. The BMI is calculated using the formula: weight divided by the square of height. The ** operator is used to calculate the square of the height. The calculated BMI value is stored in the variable bmi. Finally, the print() function displays the BMI result, and the round(bmi, 2) function rounds the result to two decimal places.The output is,
+Enter your weight in kilogram : 58
+Enter your height in meter : 1.62
+Your BMI is = 22.1
+
+
+Both for and while loops are important control structures in Python that help reduce code repetition and make programs more efficient. The for loop is suitable for iterating through a sequence or performing a known number of repetitions, whereas the while loop is suitable for repeating statements based on a condition. By using loops along with control statements such as break, continue, and else, we can create effective and flexible Python programs.
