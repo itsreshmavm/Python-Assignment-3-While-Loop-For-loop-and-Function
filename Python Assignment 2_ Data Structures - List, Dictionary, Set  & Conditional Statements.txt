@@ -1,0 +1,268 @@
+                                    Python Assignment 2: Data Structures - List, Dictionary, Set& Conditional Statements
+
+  A list in Python is a collection of multiple elements stored in a single variable. Lists are created using square brackets [] and can contain different types of data, such as integers and strings. In this assignment, we create two lists named age_list and name_list. The age_list contains five integer values, while the name_list contains five names. Python provides different methods to modify lists. The append() method is used to add an element at the end of a list, while the insert() method is used to add an element at a specific position. The remove() method deletes a particular value, and the pop() method removes the last element by default. The extend() method adds multiple elements to an existing list. The sort() method arranges the elements in ascending or descending order. We can also use the max() function to find the largest value, the min() function to find the smallest value, and the sum() function to calculate the total of all numerical elements.
+
+1. List Creation:
+
+a) Create a list named age_list with five integer elements. For eg., [24, 25, 26, 27, 28]
+    age_list = [24, 25, 26, 27, 28]
+    print("Age list :",age_list)
+
+    # A list is used to store multiple values in a single variable, and it is defined using square brackets [].
+    # Create an integer list names as age_list.print the list. ie, Age list : [24, 25, 26, 27, 28]
+    # The list allows us to store, access, modify, and manipulate multiple age values easily using a single variable name.
+
+b. Create a list named name_list with five string elements.
+    name_list =["Sonia","Vivek","Priya","Albert","Mathew"]
+    print("Name list :",name_list
+
+    # Creates a list named name_list containing five string elements.
+    # name_list is used to store multiple values in a single variable, and it is created using square brackets [].
+    # The print() function is used to display all the elements of the list on the screen.ie, Name list : ['Sonia', 'Vivek', 'Priya', 'Albert', 'Mathew']
+
+
+2. List Operations / Modifications:
+
+a) Append the string "Yazhini" to name_list.
+    name_list.append("Yazhini")
+    print(name_list)
+
+    # This Python program uses the append() method to add the string "Yazhini" to the existing name_list.
+    # The append() method is used to add a new element at the end of a list.
+    # "Yazhini" is added as the sixth element in the list. 
+    # Finally, the print() function displays the updated list containing all six names.ie, ['Sonia', 'Vivek', 'Priya', 'Albert', 'Mathew', 'Yazhini']
+
+b) Insert the element 30 at index 2 in age_list.
+    age_list.insert(2,30)
+    print(age_list)
+
+    # The insert() method to add the integer 30 at index 2 in the existing age_list.
+    # The insert() method is used to add an element at a specific position in a list.
+    # 2 represents the index position where the new element should be inserted, and 30 is the value to be added.
+    # Python uses zero-based indexing, index 2 represents the third position in the list. 
+    # The existing elements are shifted one position to the right to make space for the new element.
+    # Finally, the print() function displays the updated list.ie, [24, 25, 30, 26, 27, 28]
+
+c) Remove the string "Yazhini" from name_list.
+    name_list.remove("Yazhini")
+    print(name_list)
+
+    # The remove() method is used to remove a specific element from a list by specifying its value.
+    # Here, "Yazhini" is removed from the list, while all the other elements remain unchanged.
+    # Finally, the print() function displays the updated list without the removed name.ie, ['Sonia', 'Vivek', 'Priya', 'Albert', 'Mathew']
+
+d) Pop the last element from age_list.
+    age_list.pop()
+    print(age_list)
+
+    # The pop() method removes an element from a list.
+    # Here, the last element, 28, is removed from the list. 
+    # The remaining elements stay unchanged. 
+    # Finally, the print() function displays the updated list without the last element.ie, [24, 25, 30, 26, 27]
+
+e) Extend the age_list with additional ages [29, 30, 26].
+    age_list.extend([29, 30, 26])
+    print(age_list)
+
+    # The extend() method is used to add all the elements from another list to the end of the current list.
+    # Here,the additional ages [29, 30, 26] are added to age_list.
+    # The append() method, which adds an entire list as a single element, extend() adds each element individually.
+    # Finally,the print() function displays the updated list containing all the ages.ie, [24, 25, 30, 26, 27, 29, 30, 26]
+
+f) Sort age_list in descending order.
+    age_list.sort(reverse=True)
+    print("The sorted list :",age_list)
+
+    # The sort() method to arrange the elements of age_list in descending order.
+    # reverse=True, the elements are arranged from the largest value to the smallest value. 
+    # Here, the ages are sorted in descending order, starting from 30 and ending at 24.
+    # The output will be, The sorted list : [30, 30, 29, 27, 26, 26, 25, 24]
+
+g) Find Max age, Min age and sum of all ages from age_list.
+    max_age = max(age_list)
+      print("Maximum age:", max_age)
+    min_age = min(age_list)
+      print("Minimum age:", min_age)
+    total_age = sum(age_list)
+      print("Sum of all ages:", total_age)
+
+    # The max() function returns the largest value in the list, which is 30 and stored in the variable max_age.
+    # The min() function returns the smallest value in the list, which is 24 and stored in the variable min_age.
+    # The sum() function adds all the integer elements in the list and returns their total, which is 217 and stored in the variable total_age.
+    # Finally, the print() function displays all three results on the screen.
+    ie, Maximum age: 30
+        Minimum age: 24
+        Sum of all ages: 217
+
+
+3. Accessing List Elements:
+
+a) Print the first element of name_list.
+    print("First name from the list : ",name_list[0])
+
+    # Python uses index numbers to access elements in a list. Indexing starts from 0, not 1.
+    # Here the index[0]=Sonia.So that will be show as an output.ie, First name from the list :  Sonia
+
+b) Print the last element of name_list.
+    print("Last name from the list : ",name_list[-1])
+
+    # To access the elements of a list, we use indexing.
+    # Python supports both positive and negative indexing. 
+    # Positive indexing starts from 0 and moves from left to right, whereas negative indexing starts from -1 and moves from right to left.
+    # Therefore, by using name_list[-1], we can directly access the last element of the list without needing to know the total number of elements in it.
+    # Output is,Last name from the list :  Mathew
+
+c) Print the elements from index 2 to index 4 in name_list.
+    print("Middle names from the list:",name_list[2:5])
+
+    # To print the elements from index 2 to index 4 in Python, we use list slicing.
+    # List slicing allows us to access a specific range of elements from a list.
+    # We use 5 as the ending index because Python stops before the specified stop index.
+    # Index 4 will be included while index 5 will not.
+    # Here, name_list[2:5] starts from index 2='Priya' and continues up to index 4='Mathew'.
+    # In Python list slicing, the start index is included, but the stop index is excluded.
+    # Output is,Middle names from the list: ['Priya', 'Albert', 'Mathew']
+
+d) Print the elements of name_list in reverse order.
+    print("Reverse name list:",name_list[::-1])
+
+Use list slicing with a step value of -1.The syntax for list slicing is list_name[start:stop:step], where start specifies the starting index, stop specifies the ending index, and step specifies the direction and interval in which the elements are accessed.When we use -1 as the step value, Python moves through the list from right to left, starting from the last element and ending at the first element. Output is, Reverse name list: ['Mathew', 'Albert', 'Priya', 'Vivek', 'Sonia']
+
+
+ Dictionary (Creation, Modification and Access):
+  A dictionary in Python is a data structure used to store information in key-value pairs. It is created using curly brackets {}. Each key is connected to a corresponding value. In this assignment, we create a dictionary named student_marks that stores the names of five students as keys and their marks as values. We can access a student's mark by using their name as the key. To add a new student, we assign a mark to a new key in the dictionary. Similarly, we can update an existing student's mark by assigning a new value to their key. Python provides three important dictionary methods: keys(), values(), and items(). The keys() method displays all the student names, the values() method displays all the marks, and the items() method displays both the student names and their corresponding marks. Dictionaries are useful for storing and managing related information in an organised way.
+
+a) Create a dictionary named student_marks that maps the names of five students to their marks (use scale of from 0 to 100).
+    student_marks = {"Sonia": 75,"Vivek'": 81,"Priya": 88,"Albert": 91,"Mathew":89}
+      print(student_marks)
+    
+student_marks is the name of the dictionary.Names are keys and marks are values.Curly brackets {} are used to create the dictionary.A colon (:) separates each student's name from their marks.Commas (,) separate the different key-value pairs.In a Python dictionary, every key is associated with a value. Here, student names are the keys and their marks are the values.The out is, {'Sonia': 75, "Vivek'": 81, 'Priya': 88, 'Albert': 91, 'Mathew': 89}
+
+b) Access and print the mark of a specific student, of your choice.
+    print("Display the student mark:",student_marks["Priya"])
+
+    To access and print the marks of a particular student from the student_marks dictionary,we use the student's name.Dictionary values can be accessed by using the corresponding key inside square brackets [].By writing student_marks["Priya"], Python searches for the key "Priya" in the dictionary and retrieves its corresponding value, which is 88. The output is,Display the student mark: 88
+
+c) Add a new student "Janani" with a mark of 80 to the student_marks dictionary.
+    student_marks["Janani"] = 80
+      print("Updated student details:",student_marks)
+
+Here, "Janani" is the new key, and 80 is the corresponding value.Python automatically adds this new key-value pair to the existing dictionary without removing or changing the other students' marks.The output is, Updated student details: {'Sonia': 75, "Vivek'": 81, 'Priya': 88, 'Albert': 91, 'Mathew': 89, 'Janani': 80}
+
+d) Update the mark of any one older student to 82.
+    student_marks = {"Sonia": 75,"Vivek": 81,"Priya": 88,"Albert": 91,"Mathew":89, "Janani": 80}
+    student_marks["Priya"] = 82
+      print("Updated list:",student_marks)
+
+To update the mark of an existing student in a Python dictionary, we use the assignment operator (=).To change the mark of an existing student, we specify the student's name inside square brackets [] after the dictionary name and assign the new mark."Priya" as the student and change his previous mark from 88 to 82. We write student_marks["Priya"] = 82. Python searches for the key "Priya" in the dictionary and replaces its old value with 82. The output is, Updated list: {'Sonia': 75, 'Vivek': 81, 'Priya': 82, 'Albert': 91, 'Mathew': 89, 'Janani': 80}
+
+e) Use the keys(), values(), and items() methods to print all keys, values, and key-value pairs in the student_marks dictionary.
+    print("Student Names:", student_marks.keys())
+    print("\n")
+    print("Student Marks:", student_marks.values())
+    print("\n")
+    print("Student Name and Marks:", student_marks.items())
+
+The keys() is used to retrieve all the keys (student names) from the dictionary.Here, it displays the names of all six students: Sonia,Vivek,Priya,Albert,Mathew,Janani.The values() is used to retrieve all the values (student marks).Here, it displays the marks of the students: 75, 81, 82, 91, 89, 80.The items() is used to retrieve both the keys and values together as key-value pairs.Each pair contains a student's name and their corresponding mark.ie,'Sonia', 75.The output is, 
+
+Student Names: dict_keys(['Sonia', 'Vivek', 'Priya', 'Albert', 'Mathew', 'Janani'])
+
+
+Student Marks: dict_values([75, 81, 82, 91, 89, 80])
+
+
+Student Name and Marks: dict_items([('Sonia', 75), ('Vivek', 81), ('Priya', 82), ('Albert', 91), ('Mathew', 89), ('Janani', 80)])
+
+Sets:
+A set in Python is a collection of unique elements. It is created using curly brackets {} and does not allow duplicate values.
+
+a) Create a set called my_set with following values:['a','e','i','o','u','a','a','i'].Analyse the output and provide explanation for the same.
+    my_set = set(['a', 'e', 'i', 'o', 'u', 'a', 'a', 'i'])
+      print("My set :",my_set)
+
+  Create a set named my_set using the set() function and pass the given list as an argument.The list contains repeated values such as 'a' and 'i', Python automatically removes the duplicates when converting the list into a set.The output is, My set : {'u', 'e', 'a', 'i', 'o'}
+
+b) Attempt to change the value of my_set[4] = 's'. If code throws an error, provide an explanation.
+    my_set = set(['a', 'e', 'i', 'o', 'u', 'a', 'a', 'i'])
+    my_set[4] = 's'
+    print(my_set)
+
+  sets do not support indexing because their elements are not stored in a fixed order.my_set is a set containing unique vowel elements.my_set[4] attempts to access the element at index 4.
+The assignment operator (=) attempts to replace the element with 's'.Python raises a TypeError because set elements cannot be modified using indexing.
+
+Initial output : 
+TypeError                                
+Cell In[27], line 2
+      1 my_set = set(['a', 'e', 'i', 'o', 'u', 'a', 'a', 'i'])
+----> 2 my_set[4] = 's'
+      3 print(my_set)
+
+TypeError: 'set' object does not support item assignment
+
+After that the code is changed to,
+my_set.add('s')
+print(my_set)
+
+Final Output is, {'u', 'e', 'a', 'i', 'o', 's'}
+
+c) Create two sets:set1 with values: {1, 3, 5, 7, 9},set2 with values: {2, 3, 5, 8, 10}
+    The first set, set1, contains the values 1, 3, 5, 7, 9, and the second set, set2, contains the values 2, 3, 5, 8, 10.Assign these values directly to the variables using curly brackets.Sets store only unique elements and do not maintain a fixed order.They are useful for performing mathematical operations such as union, intersection, and difference.
+The output is, Set 1: {1, 3, 5, 7, 9}
+                Set 2: {2, 3, 5, 8, 10}
+
+d) Compute and print the union and intersection of set1 and set2.
+    The union operation combines all the elements from both sets and removes duplicate values.Here, the union contains 1, 2, 3, 5, 7, 8, 9, 10. The common elements 3 and 5 appear only once.
+The intersection operation finds the elements that are present in both sets. Here, the common elements are 3 and 5, so the intersection is {3, 5}.
+The output is, Union of set1 and set2: {1, 2, 3, 5, 7, 8, 9, 10}
+                Intersection of set1 and set2: {3, 5}
+
+
+Operators & Conditional Statements :(IF, ELIF, ELSE)
+Conditional statements in Python are used to make decisions based on specific conditions. The three main conditional statements are if, elif, and else. The if statement checks the first condition, the elif statement checks another condition if the previous condition is false, and the else statement executes when none of the previous conditions are satisfied. In this assignment, we need to create a performance category program that asks the user to enter a score between 0 and 10. The input() function is used to receive the score from the user, and the int() function converts the input into an integer. We then use conditional statements to identify the performance category. If the score is greater than 7, the performance is classified as Above Average. If the score is between 4 and 7, including both values, the performance is classified as Average. If the score is less than 4, the performance is classified as Below Average. We can also display a suitable message for each category to encourage the student. This program helps us understand how Python makes decisions using conditions and operators.
+
+1. Prompt user for Input. Score range should be from 0 to 10 (both inclusive).
+    Input() prompts the user to enter a score.float() converts the entered value into a numeric value.If 0 <= score <= 10 checks whether the score is within the permitted range.If the condition is true, the score is accepted.Otherwise, an invalid score message is displayed.The output is, 
+Enter your score (0 to 10):  11
+Invalid score! Please enter a score between 0 and 10.
+
+2. Find the performance category based on the input score using following criteria:
+    a. Above Average: Score greater than 7
+    b. Average: Score between 4 and 7(both inclusive)
+    c. Below Average: Score lesser than 4
+
+  In Python, if, elif, and else are used to make decisions based on conditions. Only the block belonging to the first condition that evaluates to True is executed. The statement if score > 7 checks whether the score is greater than 7. If the condition is true, it prints "Above Average". In this example, the score is 9, which is greater than 7, so the condition evaluates to True and the output displayed is Above Average.The sample output is,
+Enter your score (0 to 10):  9
+Above average 
+
+Checks whether the score is greater than or equal to 4 and less than or equal to 7. If the condition is true, it prints "Average score".Here, the score is 5, which is greater than or equal to 4 and less than or equal to 7. Therefore, the program displays "Average score".The sample output is, 
+Enter your score (0 to 10):  5
+Average score
+
+Checks the score is less than 4,then print Below average.Here score is 2.Which is less than 4.Then print Below average.The output is, 
+Enter your score (0 to 10):  2
+Below average
+
+3. Output: Print the Performance category
+    We use the print() function inside the conditional statements (if, elif, and else).Depending on the user's input score, the program displays the corresponding performance category: Above Average, Average, or Below Average.The output is,
+Enter your score (0 to 10):  8
+Performance Category: Above Average
+
+4. Additional Step: You can give a prompt of your choice to each category.For eg: If score below average “Need to Improve your performance, consistent practice will lead to better results”.
+    If score > 7: Checks whether the score is greater than 7 and displays an appreciation message.Elif 4 <= score <= 7: Checks whether the score is between 4 and 7 (both inclusive) and displays an encouraging message.Else: Executes when the score is less than 4 and displays a message encouraging the user to improve.print() displays the performance category and the corresponding motivational message.The outputs are,
+Enter your score (0 to 10):  4
+Performance Category: Average
+Good job! Keep practicing to achieve better results.
+
+Enter your score (0 to 10):  1
+Performance Category: Below Average
+Keep trying! Every effort brings you closer to success.
+
+Enter your score (0 to 10):  9
+Performance Category: Above Average
+Fantastic effort! Keep reaching new heights.
+
+Conclusion: 
+
+Overall, this assignment provided me with a practical understanding of the fundamental concepts of Python programming, particularly data structures and conditional statements. Through the list operations, I learned how to store multiple values in a single variable, access elements using indexing and slicing, and modify lists using methods such as append(), insert(), remove(), pop(), extend(), and sort(). I also learned how to use built-in functions such as max(), min(), and sum() to perform calculations on list elements. Working with dictionaries helped me understand how data can be stored in key-value pairs, how to access and update values, how to add new entries, and how to retrieve information using keys(), values(), and items(). The set operations introduced me to the concept of storing unique elements, removing duplicates automatically, and performing mathematical operations such as union and intersection. I also understood that sets are unordered collections and do not support indexing or direct item assignment.
+
+Furthermore, the conditional statement section helped me understand how Python makes decisions based on user input and specified conditions. By using if, elif, and else, I learned how to classify scores into different performance categories and display appropriate messages. I also gained a better understanding of comparison and logical operators and how they help control the flow of a program. Completing this assignment improved my coding skills, logical reasoning, and problem-solving ability. It also helped me become more familiar with Python syntax and the practical application of programming concepts. Overall, this assignment has strengthened my foundation in Python and increased my confidence in writing, understanding, and executing programs, which will be helpful for learning more advanced programming concepts in the future.
